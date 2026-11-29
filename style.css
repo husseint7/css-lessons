@@ -14,3 +14,8 @@ p {
   background-color: rgb(139, 57, 57);
   text-align: center;
 }
+
+p.info {
+  background-color: brown;
+  font-size: 30px;
+}
