@@ -3,3 +3,7 @@ p {
   color: red;
   font-size: 30px;
 }
+
+.className {
+  background-color: blue;
+}
