@@ -4,6 +4,7 @@ p {
   font-size: 30px;
 }
 
+/* class selector */
 .className {
-  background-color: blue;
+  background-color: rgb(145, 81, 189);
 }
