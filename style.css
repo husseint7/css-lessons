@@ -16,6 +16,7 @@ p {
 }
 
 p.info {
-  background-color: brown;
+  background-color: rgb(116, 42, 165);
+  color: white;
   font-size: 30px;
 }
