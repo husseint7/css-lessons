@@ -9,6 +9,7 @@ p {
   background-color: rgb(145, 81, 189);
 }
 
+/* id selector  */
 #Name {
   background-color: rgb(139, 57, 57);
   text-align: center;
