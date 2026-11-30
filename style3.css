@@ -1,4 +1,11 @@
 p {
-  color: blue;
+  color: green;
   background-color: antiquewhite;
+}
+button {
+  background-color: blue;
+  color: white;
+  width: 400px;
+  border: none;
+  border-radius: 10px;
 }
