@@ -1,0 +1,14 @@
+p {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  font-style: italic;
+  font-variant: normal;
+  line-height: 1.5;
+}
+h1 {
+  text-align: center;
+  text-decoration: overline;
+  letter-spacing: 2px;
+  word-spacing: normal;
+}
