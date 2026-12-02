@@ -1,9 +1,15 @@
-.card {
-  background-color: blue;
+/* .card {
+  /* background-color: blue; */
   width: 200px;
   height: 100px;
-  color: white;
+  /* color: white; */
   padding: 10px;
   margin: 20px;
   border: 2px solid #970b0b;
+} */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
